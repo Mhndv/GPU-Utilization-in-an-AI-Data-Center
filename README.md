@@ -60,9 +60,9 @@ I compared the workloads using two complementary metrics: GPU-hour-weighted aver
 | Online inference | **10.4%** | **14.1%** | **81.9%** | **75.5%** |
 | Offline inference | 28.8% | 37.8% | 30.2% | 26.4% |
 
-![GPU-hour-weighted SM utilization across training, online inference and offline inference](assets/q1-weighted-utilization.png)
+<img width="988" height="526" alt="q1-low-utilization" src="https://github.com/user-attachments/assets/74b77674-6934-406f-9125-bab35ce3b149" />
 
-![Share of measured GPU-hours below the 20 percent utilization threshold](assets/q1-low-utilization.png)
+<img width="988" height="526" alt="q1-weighted-utilization" src="https://github.com/user-attachments/assets/0b16d4a4-a2db-4431-8b98-a934ec2f3421" />
 
 **Finding:** Online inference accounted for approximately 37–40% of allocated GenAI GPU-hours but had the lowest average utilization in both periods. More than three-quarters of its measured GPU-hours were below 20% utilization.
 
@@ -77,14 +77,12 @@ A GPU model can contribute a large amount of underutilization simply because it 
 | Low-utilization GPU-hours | 76.6% | 71.1% |
 | All measured GPU-hours | 78.7% | 72.0% |
 | Difference | −2.1 pp | −0.9 pp |
-
-![GPU model share of low-utilization hours relative to its measured workload share](assets/q2-model-concentration.png)
+<img width="1010" height="548" alt="q2-model-concentration" src="https://github.com/user-attachments/assets/750c731b-3995-4537-918c-400aafbd0d2f" />
 
 **Finding:** The three largest contributors to low utilization also handled a similarly large share of the workload. Their absolute contribution was explained largely by volume, rather than disproportionate underutilization.
 
 I then examined GPU models within individual workload categories, requiring at least 10,000 measured GPU-hours and 80% telemetry coverage for a model–workload combination to qualify for comparison.
-
-![Heatmap comparing low utilization across GPU models, workload types and observation windows](assets/q2-workload-model-heatmap.png)
+<img width="1086" height="468" alt="q2-workload-model-heatmap" src="https://github.com/user-attachments/assets/d656d8de-c7b7-4a6f-813c-860d653eee54" />
 
 - Online inference had low-utilization rates of 70–95% across the five GPU models shown in the heatmap.
 - A10 and A800 were consistent hotspots, with 84–95% of measured online-inference GPU-hours below 20% across both periods.
